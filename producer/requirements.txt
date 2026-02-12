@@ -1,0 +1,4 @@
+fastapi
+confluent-kafka
+uvicorn
+pymongo
